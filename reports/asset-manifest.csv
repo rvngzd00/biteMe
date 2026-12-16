@@ -1,0 +1,53 @@
+filename,source,creator,subject,use,status,representation,original,optimized,bytes
+public/images/cheese-256.webp,ImageGen from original prompt,OpenAI ImageGen,cheese,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,21232
+public/images/cheese-768.webp,ImageGen from original prompt,OpenAI ImageGen,cheese,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,169444
+public/images/cheese-1536.webp,ImageGen from original prompt,OpenAI ImageGen,cheese,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,608834
+public/images/beef-smash-256.webp,ImageGen from original prompt,OpenAI ImageGen,beef-smash,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,24402
+public/images/beef-smash-768.webp,ImageGen from original prompt,OpenAI ImageGen,beef-smash,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,211960
+public/images/beef-smash-1536.webp,ImageGen from original prompt,OpenAI ImageGen,beef-smash,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,794796
+public/images/egg-ham-256.webp,ImageGen from original prompt,OpenAI ImageGen,egg-ham,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,21498
+public/images/egg-ham-768.webp,ImageGen from original prompt,OpenAI ImageGen,egg-ham,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,168096
+public/images/egg-ham-1536.webp,ImageGen from original prompt,OpenAI ImageGen,egg-ham,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,601630
+public/images/onion-marmalade-256.webp,ImageGen from original prompt,OpenAI ImageGen,onion-marmalade,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,21620
+public/images/onion-marmalade-768.webp,ImageGen from original prompt,OpenAI ImageGen,onion-marmalade,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,179166
+public/images/onion-marmalade-1536.webp,ImageGen from original prompt,OpenAI ImageGen,onion-marmalade,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,647238
+public/images/pulled-pork-256.webp,ImageGen from original prompt,OpenAI ImageGen,pulled-pork,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,23648
+public/images/pulled-pork-768.webp,ImageGen from original prompt,OpenAI ImageGen,pulled-pork,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,197886
+public/images/pulled-pork-1536.webp,ImageGen from original prompt,OpenAI ImageGen,pulled-pork,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,731148
+public/images/kimchi-256.webp,ImageGen from original prompt,OpenAI ImageGen,kimchi,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,24480
+public/images/kimchi-768.webp,ImageGen from original prompt,OpenAI ImageGen,kimchi,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,198962
+public/images/kimchi-1536.webp,ImageGen from original prompt,OpenAI ImageGen,kimchi,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,728058
+public/images/slow-chicken-256.webp,ImageGen from original prompt,OpenAI ImageGen,slow-chicken,menu,private demo only / owner review pending,AI concept,1536x1024,256x171,24312
+public/images/slow-chicken-768.webp,ImageGen from original prompt,OpenAI ImageGen,slow-chicken,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,192338
+public/images/slow-chicken-1536.webp,ImageGen from original prompt,OpenAI ImageGen,slow-chicken,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,706072
+public/images/bar-768.webp,ImageGen from original prompt,OpenAI ImageGen,bar,venue gallery,private demo only / owner review pending,AI concept,1536x1024,768x512,55982
+public/images/bar-1536.webp,ImageGen from original prompt,OpenAI ImageGen,bar,venue gallery,private demo only / owner review pending,AI concept,1536x1024,1536x1024,163860
+public/images/bench-768.webp,ImageGen from original prompt,OpenAI ImageGen,bench,venue gallery,private demo only / owner review pending,AI concept,1536x1024,768x512,49524
+public/images/bench-1536.webp,ImageGen from original prompt,OpenAI ImageGen,bench,venue gallery,private demo only / owner review pending,AI concept,1536x1024,1536x1024,160368
+public/images/light-768.webp,ImageGen from original prompt,OpenAI ImageGen,light,venue gallery,private demo only / owner review pending,AI concept,1536x1024,768x512,60324
+public/images/light-1536.webp,ImageGen from original prompt,OpenAI ImageGen,light,venue gallery,private demo only / owner review pending,AI concept,1536x1024,1536x1024,165172
+public/images/beef-smash-1536.avif,ImageGen from original prompt,OpenAI ImageGen,beef-smash,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,313467
+public/images/beef-smash-768.avif,ImageGen from original prompt,OpenAI ImageGen,beef-smash,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,87993
+public/images/cheese-1536.avif,ImageGen from original prompt,OpenAI ImageGen,cheese,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,235618
+public/images/cheese-768.avif,ImageGen from original prompt,OpenAI ImageGen,cheese,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,71868
+public/images/egg-ham-1536.avif,ImageGen from original prompt,OpenAI ImageGen,egg-ham,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,248295
+public/images/egg-ham-768.avif,ImageGen from original prompt,OpenAI ImageGen,egg-ham,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,70268
+public/images/kimchi-1536.avif,ImageGen from original prompt,OpenAI ImageGen,kimchi,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,299693
+public/images/kimchi-768.avif,ImageGen from original prompt,OpenAI ImageGen,kimchi,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,85106
+public/images/onion-marmalade-1536.avif,ImageGen from original prompt,OpenAI ImageGen,onion-marmalade,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,265463
+public/images/onion-marmalade-768.avif,ImageGen from original prompt,OpenAI ImageGen,onion-marmalade,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,77260
+public/images/pulled-pork-1536.avif,ImageGen from original prompt,OpenAI ImageGen,pulled-pork,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,299913
+public/images/pulled-pork-768.avif,ImageGen from original prompt,OpenAI ImageGen,pulled-pork,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,83610
+public/images/slow-chicken-1536.avif,ImageGen from original prompt,OpenAI ImageGen,slow-chicken,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,1536x1024,280287
+public/images/slow-chicken-768.avif,ImageGen from original prompt,OpenAI ImageGen,slow-chicken,stage and magnifier,private demo only / owner review pending,AI concept,1536x1024,768x512,79268
+public/images/preview.jpg,Local design,Playwright capture with concept image,cheese,private link preview,private demo only / owner review pending,concept,1200x630,1200x630,140301
+public/bite.svg,Local design,Original project vector,bitten smile,favicon,private demo only / owner review pending,concept,64x64 viewBox,64x64 viewBox,347
+src/components/Icons.jsx,Local design,Original project vectors,curved BITE ME lettering and stamp,poster,private demo only / owner review pending,concept,1200x325 and 170x170 viewBox,1200x325 and 170x170 viewBox,2534
+src/styles/grain.svg,Local design,Existing project vector,grain,surface,private demo only / owner review pending,concept,160x160,160x160,407
+public/golos-text-OFL.txt,Fontsource / golos-text,see OFL notice,typeface licence,local fonts,OFL 1.1,font,n/a,n/a,4392
+public/caveat-OFL.txt,Fontsource / caveat,see OFL notice,typeface licence,local fonts,OFL 1.1,font,n/a,n/a,4384
+public/Anton-OFL.txt,Fontsource / Anton,see OFL notice,typeface licence,local fonts,OFL 1.1,font,n/a,n/a,4390
+public/oswald-OFL.txt,Fontsource / oswald,see OFL notice,typeface licence,local fonts,OFL 1.1,font,n/a,n/a,4388
+none,https://oad.archi/work/bite-me,Alvis Rozenbergs / OAD,venue,research,reference only / no reuse permission,real reference,not imported,none,0
+none,https://wolt.com/lv/lva/riga/restaurant/bite-me-artilerijas,merchant / photographer unknown,food and branding,research,reference only / no reuse permission,real reference,not imported,none,0
+none,https://www.itsnova.com/krisjanis/projects/WRqrjkRyleOB,Krisjanis Steins / rights holder,brand identity,research,reference only / no reuse permission,real reference,not imported,none,0

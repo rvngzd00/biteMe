@@ -1,0 +1,36 @@
+
+> bite-me-private-concept@0.1.0 build
+> npm run validate && vite build
+
+
+> bite-me-private-concept@0.1.0 validate
+> node scripts/snapshot.js && node src/data/index.js
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                   1.15 kB │ gzip:  0.57 kB
+dist/assets/oswald-cyrillic-700-normal-BO0IwMyy.woff2             6.75 kB
+dist/assets/anton-vietnamese-400-normal-2FfR1wHA.woff             6.82 kB
+dist/assets/oswald-cyrillic-700-normal-DxuP1Pb9.woff              8.54 kB
+dist/assets/anton-vietnamese-400-normal-CkBxLiRJ.woff2            8.68 kB
+dist/assets/oswald-latin-700-normal-vy6hmKSr.woff2               12.67 kB
+dist/assets/anton-latin-400-normal-AUNGEG_V.woff                 15.63 kB
+dist/assets/oswald-latin-700-normal-UmC9Ev9x.woff                16.07 kB
+dist/assets/golos-text-cyrillic-ext-wght-normal-hICkpzq7.woff2   17.50 kB
+dist/assets/anton-latin-400-normal-Byf51wtH.woff2                18.61 kB
+dist/assets/golos-text-latin-ext-wght-normal-B-I5lbAQ.woff2      19.18 kB
+dist/assets/golos-text-cyrillic-wght-normal-mKek_fSS.woff2       22.03 kB
+dist/assets/anton-latin-ext-400-normal-BMODBQc6.woff             28.07 kB
+dist/assets/caveat-latin-ext-wght-normal-Byk3UhVp.woff2          29.47 kB
+dist/assets/anton-latin-ext-400-normal-SyiqE2Jt.woff2            31.35 kB
+dist/assets/golos-text-latin-wght-normal-BS5oQT7X.woff2          37.91 kB
+dist/assets/caveat-cyrillic-ext-wght-normal-DiMfzA-V.woff2       42.85 kB
+dist/assets/caveat-latin-wght-normal-C1hSzPvX.woff2              74.93 kB
+dist/assets/caveat-cyrillic-wght-normal-D5lnP6kL.woff2           77.21 kB
+dist/assets/index-ts8EvYCV.css                                   23.81 kB │ gzip:  6.66 kB
+dist/assets/index-BAmjRegc.js                                   256.42 kB │ gzip: 81.82 kB
+
+✓ built in 148ms

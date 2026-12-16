@@ -1,0 +1,60 @@
+{
+  "chromium": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "webkit": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "zoom": {
+    "width": 720,
+    "height": 406,
+    "dpr": 2,
+    "scrollWidth": 720
+  },
+  "contrast": {
+    "ink / paper": 15.45,
+    "ink / yellow": 12.03,
+    "ink / white": 16.37,
+    "purple / paper": 9.52,
+    "purple / yellow": 7.41,
+    "purple / white": 10.09
+  },
+  "glyphs": [
+    {
+      "familyName": "Anton",
+      "postScriptName": "Anton-Regular",
+      "isCustomFont": true,
+      "glyphCount": 31
+    }
+  ],
+  "cyrillic": [
+    {
+      "familyName": "Oswald",
+      "postScriptName": "Oswald-Bold",
+      "isCustomFont": true,
+      "glyphCount": 27
+    }
+  ]
+}

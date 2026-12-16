@@ -1,0 +1,101 @@
+.section {padding-block:clamp(54px,6.5vw,135px);font-size:clamp(16px,1.22vw,24px)}
+.menu {display:grid;grid-template-columns:32% 1fr;gap:7%;color:var(--purple);align-items:start}
+.section-head {position:sticky;top:calc(var(--header) + 35px)}
+#menu-title {font-size:clamp(48px,6.15vw,126px);position:relative;width:fit-content}
+.rays {position:absolute;width:.75em;right:-.67em;top:-.4em}
+.filters {display:grid;margin:clamp(24px,2.4vw,48px) 0}
+.filters button {justify-content:start;padding:.56em .7em;border-bottom:1px solid;font-weight:650;font-size:1.13em;text-align:left;transition:background .22s}
+.filters sup {font-size:.64em;align-self:start;margin-top:3px}
+.filters .arrow {margin-left:auto;opacity:0}
+.filters [aria-pressed=true] {background:var(--purple);color:var(--paper)}
+.filters [aria-pressed=true] .arrow,.filters button:hover .arrow {opacity:1}
+.source,.note,.hours p {font-size:max(.86em,14px);color:var(--ink);margin:1.5em 0;max-width:45ch}
+.menu-group>h3 {font:700 clamp(29px,2.9vw,54px)/1.2 var(--script);padding-bottom:.25em;border-bottom:2px solid}
+.menu-group+.menu-group {margin-top:3em}
+.row {position:relative;display:flex;align-items:center;gap:3.6%;padding:1.35em 0;border-bottom:1px solid #4314be60;color:var(--ink)}
+.row h3 {font-size:1.3em;line-height:1.15;letter-spacing:-.04em}
+.row.grilled h3 {font:var(--weight) 1.65em/1.16 var(--display);letter-spacing:0;text-transform:uppercase;color:var(--purple)}
+.row img {width:20%;height:auto;transition:transform .35s var(--ease)}
+.row a {justify-content:flex-start}
+.row .arrow {width:.8em;transform:rotate(-45deg);transition:transform .3s}
+.row a:after {content:"";position:absolute;inset:0}
+.row:hover img {transform:rotate(-6deg) scale(1.09)}
+.row:hover .arrow {transform:rotate(-90deg)}
+.row strong {margin-left:auto;white-space:nowrap;font-size:1.3em;color:var(--purple)}
+.row p {font-size:max(.93em,15px);max-width:50ch;margin-top:.25em}
+.space,footer {background:var(--purple);color:var(--paper)}
+.space-title {display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:2em}
+.space-title h2 {color:var(--yellow)}
+.space-title span {font-weight:600;margin-bottom:.6em}
+.gallery {display:grid;grid-template-columns:64% 1fr;align-items:center;gap:4%}
+.perspective {position:relative;aspect-ratio:1.5;animation:open-room .8s var(--ease)}
+@keyframes open-room {from{clip-path:circle(18% at 45% 45%)}to{clip-path:circle(85% at 45% 45%)}}
+.perspective figcaption {position:absolute;bottom:16px;left:16px;font-size:max(14px,.83em);background:var(--ink);padding:.38em .8em;pointer-events:none}
+.view {position:absolute;inset:0;border-top-right-radius:18vw;overflow:hidden;background:var(--ink);cursor:zoom-in}
+.view img {width:100%;height:100%;object-fit:cover;transition:transform .75s var(--ease)}
+.view[aria-pressed=true] img {transform:scale(1.65)}
+.view[aria-pressed=true] {cursor:zoom-out}
+.view span {position:absolute;bottom:16px;right:16px;color:var(--ink);background:var(--yellow);width:clamp(44px,4vw,74px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font-size:1.75em}
+.angles>div {border-top:1px solid}
+.angles>div:last-child {border-bottom:1px solid}
+.angles button {width:100%;justify-content:start;text-align:left;padding:.6em 0;font:var(--weight) clamp(27px,2.85vw,58px)/1.2 var(--display);text-transform:uppercase;gap:.55em}
+.angles small {font:600 .48em 'Golos Text Variable',sans-serif}
+.angles .arrow {margin-left:auto;width:.9em}
+.angles button:is(:hover,[aria-pressed=true]) {color:var(--yellow)}
+.angles [aria-pressed=true] .arrow {transform:rotate(180deg)}
+.angles p {margin-bottom:1.85em;max-width:40ch}
+.visit {display:grid;grid-template-columns:1.55fr 1fr;gap:5%;align-items:center;color:var(--purple)}
+.visit h2 {display:flex;gap:.25em;align-items:center;font:700 clamp(30px,3vw,60px)/1.2 var(--script);text-transform:none}
+.visit .pin {width:1em}
+address {font-style:normal}
+address p {font:var(--weight) min(6.7vw,144px)/1.08 var(--display);text-transform:uppercase;margin:.18em 0;letter-spacing:-.03em}
+address a {font-size:1.4em;font-weight:700;display:flex;width:fit-content;margin:1em 0}
+address a:hover,footer a:hover {text-decoration:underline}
+.hours h3 {font:var(--weight) clamp(32px,3.3vw,72px)/1.2 var(--display);text-transform:uppercase;margin-bottom:1em}
+.hours dl div {display:flex;justify-content:space-between;gap:10px;padding:.7em 0;border-bottom:1px solid}
+.hours dd {font-weight:700;white-space:nowrap}
+.hours .button {background:var(--yellow);color:var(--ink)}
+.hours .button:hover {background:var(--purple);color:white}
+.links,.fine {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:2.2em 0}
+.links {font-weight:700;font-size:clamp(16px,1.3vw,24px)}
+.links .languages {margin-left:auto}
+footer .wrap>svg {width:100%;color:var(--yellow)}
+.fine {font-size:clamp(14px,1.1vw,21px)}
+@media(max-height:700px){.section-head {position:static}}
+@media(max-width:959px){
+ .menu,.visit {grid-template-columns:1fr;gap:38px}
+ .menu {min-height:calc(100svh - var(--header));align-content:start}
+ .section-head {position:static}
+ #menu-title {font-size:clamp(50px,11vw,96px)}
+ .filters {display:flex;flex-wrap:wrap;gap:4px;margin:20px 0}
+ .filters button {font-size:15px;gap:5px;border:1px solid;padding:7px 10px}
+ .filters .arrow {display:none}
+ .source {margin:10px 0}
+ .menu-group+.menu-group {margin-top:2em}
+ .gallery {grid-template-columns:1fr;gap:28px}
+ .angles {min-height:280px}
+ .angles [aria-pressed=true] .arrow {transform:rotate(-90deg)}
+ .space-title {display:block;margin-bottom:16px}
+ .space-title span {display:block;margin-top:12px}
+ .space-title h2 {font-size:clamp(46px,10.8vw,95px)}
+ address p {font-size:11.2vw}
+ .links .languages {margin-left:0}
+ .links {justify-content:start}
+}
+@media(max-width:600px){
+ .filters button {font-size:14px;gap:4px;padding:6px 8px}
+ .row {gap:12px;font-size:14px}
+ .row.grilled {display:grid;grid-template-columns:22% 1fr auto;align-items:center}
+ .row.grilled>div {display:contents}
+ .row.grilled img {width:100%;grid-row:1;grid-column:1}
+ .row.grilled h3 {grid-row:1;grid-column:2;font-size:1.45em}
+ .row.grilled strong {grid-row:1;grid-column:3}
+ .row.grilled p {grid-row:2;grid-column:1/-1;margin:0}
+ .row h3 {font-size:17px}
+ .row a {gap:5px}
+ .perspective {aspect-ratio:1.07}
+ .perspective figcaption {bottom:10px;left:10px;font-size:13px}
+ .view span {right:10px;bottom:10px}
+ .links {gap:4px 16px}
+ .hours dl {font-size:15px}
+}

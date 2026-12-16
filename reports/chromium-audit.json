@@ -1,0 +1,98 @@
+{
+  "resources": [
+    [
+      "cheese-768.avif",
+      71868
+    ],
+    [
+      "anton-latin-400-normal-Byf51wtH.woff2",
+      18612
+    ],
+    [
+      "index-BAmjRegc.js",
+      80760
+    ],
+    [
+      "index-ts8EvYCV.css",
+      6625
+    ],
+    [
+      "golos-text-latin-wght-normal-BS5oQT7X.woff2",
+      37916
+    ],
+    [
+      "caveat-latin-wght-normal-C1hSzPvX.woff2",
+      74932
+    ],
+    [
+      "golos-text-latin-ext-wght-normal-B-I5lbAQ.woff2",
+      19180
+    ],
+    [
+      "anton-latin-ext-400-normal-SyiqE2Jt.woff2",
+      31356
+    ],
+    [
+      "caveat-latin-ext-wght-normal-Byk3UhVp.woff2",
+      29472
+    ],
+    [
+      "cheese-256.webp",
+      21232
+    ],
+    [
+      "beef-smash-256.webp",
+      24402
+    ],
+    [
+      "egg-ham-256.webp",
+      21498
+    ],
+    [
+      "onion-marmalade-256.webp",
+      21620
+    ],
+    [
+      "pulled-pork-256.webp",
+      23648
+    ],
+    [
+      "kimchi-256.webp",
+      24480
+    ],
+    [
+      "slow-chicken-256.webp",
+      24312
+    ],
+    [
+      "bar-1536.webp",
+      163860
+    ]
+  ],
+  "scans": {
+    "default": {
+      "passed": 28,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "violations": []
+    },
+    "inside": {
+      "passed": 29,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "violations": []
+    },
+    "drawer": {
+      "passed": 29,
+      "incomplete": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "violations": []
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "provisional_not_official",
+  "colors": {
+    "yellow": "#F5DA45",
+    "purple": "#40205E",
+    "ink": "#22182A",
+    "paper": "#FFF9E9",
+    "ply": "#D7B98F",
+    "steel": "#D4D5D1",
+    "white": "#FFFFFF"
+  },
+  "font": {
+    "display": "Impact, Haettenschweiler, Arial Narrow, Arial, sans-serif",
+    "body": "system-ui, -apple-system, Arial, sans-serif",
+    "note": "Use system fallback initially. If licensed official face provided, test ā č ē ģ ī ķ ļ ņ š ū ž and uppercase; avoid unlicensed fonts."
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "breakpoints": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920,
+    2560
+  ],
+  "motion": {
+    "quickMs": 140,
+    "swapMs": 460,
+    "revealMs": 640,
+    "ease": "cubic-bezier(.22,.75,.22,1)"
+  },
+  "grid": {
+    "desktopColumns": 12,
+    "mobileColumns": 4,
+    "gutterDesktop": 24,
+    "gutterMobile": 16,
+    "maxContentPx": 1440
+  },
+  "radius": {
+    "control": 4,
+    "architecturePortal": "50%"
+  },
+  "touchTargetPx": 44
+}

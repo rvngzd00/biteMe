@@ -1,0 +1,198 @@
+[
+  {
+    "id": "S01",
+    "url": "https://wolt.com/lv/lva/riga/restaurant/bite-me-artilerijas",
+    "scope": "Merchant delivery listing: names, price, contact, delivery hours",
+    "status": "verified_listing",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S02",
+    "url": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+    "scope": "English delivery entry",
+    "status": "verified_listing",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S03",
+    "url": "https://oad.archi/work/bite-me",
+    "scope": "Architecture studio project, team, design, 2026",
+    "status": "primary_portfolio",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S04",
+    "url": "https://www.itsnova.com/krisjanis/projects/WRqrjkRyleOB",
+    "scope": "Branding portfolio, Krisjanis Steins",
+    "status": "primary_portfolio",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S05",
+    "url": "https://www.instagram.com/biteme.riga/",
+    "scope": "Instagram linked by directories; direct feed not inspected",
+    "status": "linked_not_directly_inspected",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S06",
+    "url": "https://ftm.lv/registry/50203595591",
+    "scope": "Registry-data aggregator and financial figures",
+    "status": "corroborated_secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S07",
+    "url": "https://www.kombo.lv/lv/profile/50203595591/art44",
+    "scope": "Financial figures and submission date",
+    "status": "corroborated_secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S08",
+    "url": "https://www.lursoft.lv/gada-parskati/art44/50203595591?l=lv",
+    "scope": "Reporting period and legal registration",
+    "status": "registry_listing",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S09",
+    "url": "https://goodtime.lv/place/bite-me?lang=en",
+    "scope": "Current riverside venue description/contact",
+    "status": "secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S10",
+    "url": "https://novovibe.com/en/latvia/riga/breakfast-and-brunch/bite-me",
+    "scope": "4.8/189 reported rating, editorial summary; may include historical venue",
+    "status": "secondary_not_live_google",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S11",
+    "url": "https://www.happycow.net/reviews/bite-me-riga-528410",
+    "scope": "Plant-based listing, no reviews at access",
+    "status": "secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S12",
+    "url": "https://wolt.com/en/lva/riga/district/bisumuiza/category/sandwich",
+    "scope": "Merchant registration number association",
+    "status": "verified_listing",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S13",
+    "url": "https://www.bigbadbagels.lv/",
+    "scope": "Local comparator official site",
+    "status": "primary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S14",
+    "url": "https://wolt.com/en/lva/riga/restaurant/big-bad-bagels",
+    "scope": "Local comparator delivery",
+    "status": "verified_listing",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S15",
+    "url": "https://oad.archi/work/balts",
+    "scope": "Local architecture comparator",
+    "status": "primary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S16",
+    "url": "https://silovs.lv/en/blog/how-much-does-website-development-cost-in-latvia-in-2026",
+    "scope": "Indicative provider market range",
+    "status": "provider_estimate",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S17",
+    "url": "https://kdes.lv/en/pricing",
+    "scope": "Provider advertised tiers",
+    "status": "provider_quote",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S18",
+    "url": "https://dizainsweb.lv/en/insights/how-much-does-a-website-cost/",
+    "scope": "Provider advertised pricing",
+    "status": "provider_quote",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S19",
+    "url": "https://awards.exhibita.design/canon.html",
+    "scope": "Curated awards archive, not live interaction test",
+    "status": "archive",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S20",
+    "url": "https://dev-nj.com/en/design?category=food-env",
+    "scope": "Design reference directory",
+    "status": "archive",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S21",
+    "url": "https://hilostudiolab.com/en/projects/tabasco",
+    "scope": "Tabasco case study",
+    "status": "primary_case_study",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S22",
+    "url": "https://tubikstudio.com/works/spylt",
+    "scope": "SPYLT case study",
+    "status": "primary_case_study",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S23",
+    "url": "https://okto.co/work/oatly/",
+    "scope": "Oatly case study",
+    "status": "primary_case_study",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S24",
+    "url": "https://www.findglocal.com/LV/Riga/495038507034697/BITE-ME.Riga",
+    "scope": "Social mirror; dates and current claims need direct confirmation",
+    "status": "secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S25",
+    "url": "https://www.linkedin.com/company/oadarchi/",
+    "scope": "OAD statement on yellow/purple, chef",
+    "status": "primary_post_excerpt",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S26",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g274967-d34463780-Reviews-Bite_Me-Riga_Riga_Region.html",
+    "scope": "Small review sample",
+    "status": "secondary",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S27",
+    "url": "https://awards.exhibita.design/category/food-drink.html",
+    "scope": "Food design archive",
+    "status": "archive",
+    "accessed": "2026-12-15"
+  },
+  {
+    "id": "S28",
+    "url": "https://stillopen.now/riga/bite-me-n14002333284",
+    "scope": "Address cross-check",
+    "status": "secondary",
+    "accessed": "2026-12-15"
+  }
+]

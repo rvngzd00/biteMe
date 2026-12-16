@@ -1,0 +1,4 @@
+
+> bite-me-private-concept@0.1.0 lint
+> eslint src scripts tests *.js
+

@@ -1,0 +1,58 @@
+
+> bite-me-private-concept@0.1.0 pretest
+> npm run validate
+
+
+> bite-me-private-concept@0.1.0 validate
+> node scripts/snapshot.js && node src/data/index.js
+
+
+> bite-me-private-concept@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: valid listing, price source, locale and unknowns
+ok 1 - valid listing, price source, locale and unknowns
+  ---
+  duration_ms: 9.402541
+  type: 'test'
+  ...
+# Subtest: invalid data rejected
+ok 2 - invalid data rejected
+  ---
+  duration_ms: 0.654875
+  type: 'test'
+  ...
+# Subtest: reveal, reverse and ignore stale completion
+ok 3 - reveal, reverse and ignore stale completion
+  ---
+  duration_ms: 0.103708
+  type: 'test'
+  ...
+# Subtest: last intent wins before midpoint and after commit
+ok 4 - last intent wins before midpoint and after commit
+  ---
+  duration_ms: 0.12875
+  type: 'test'
+  ...
+# Subtest: reduced motion is synchronous and wraps
+ok 5 - reduced motion is synchronous and wraps
+  ---
+  duration_ms: 0.060291
+  type: 'test'
+  ...
+# Subtest: all UI keys, arrays and menu fields exist in LV, EN and RU
+ok 6 - all UI keys, arrays and menu fields exist in LV, EN and RU
+  ---
+  duration_ms: 0.320917
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 80.546792
