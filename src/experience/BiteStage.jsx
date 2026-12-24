@@ -54,7 +54,7 @@ function Product({product,t,photo,open,send,inside}) {
       <div className="toast">
         <picture>
           {!photo && <source type="image/avif" srcSet={sources(id,'avif')} sizes={sizes}/>}
-          <img {...image} alt={product.name[t.lang]+' · '+t.illustration} fetchPriority="high" onError={()=>setFailed(true)}/>
+          <img {...image} alt={product.name[t.lang]} fetchPriority="high" onError={()=>setFailed(true)}/>
         </picture>
         <div className="glass" ref={lens} role="slider" aria-hidden={!open}
           tabIndex={open?0:-1} aria-label={t.inspect} aria-valuenow={56} aria-valuemin={23} aria-valuemax={77}
@@ -129,6 +129,6 @@ export function BiteStage({motion, t, photo}) {
       </div>
       <a className="explore" href={location.pathname==='/prototype'?'/#menu':'#menu'}>{t.navMenu}<Arrow direction="down"/></a>
     </div>
-    <small className="credit">{t.illustration} · {t.delivery}</small>
+    <small className="credit">{t.delivery}</small>
   </div>
 }

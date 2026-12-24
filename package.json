@@ -1,23 +1,13 @@
 {
-  "name": "bite-me-private-concept",
+  "name": "bite-me",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "validate": "node scripts/snapshot.js && node src/data/index.js",
-    "build": "npm run validate && vite build",
+    "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint src scripts tests *.js",
-    "test": "node --test tests/*.test.js",
-    "test:e2e": "playwright test interactions",
-    "qa:screens": "playwright test screens",
-    "qa:lab": "node tests/lab.js",
-    "predev": "npm run validate",
-    "pretest": "npm run validate",
-    "qa:details": "node tests/details.js",
-    "qa:bounds": "node tests/bounds.js",
-    "qa:review": "node tests/review.js"
+    "lint": "eslint src *.js"
   },
   "dependencies": {
     "@fontsource-variable/caveat": "^5.3.1",

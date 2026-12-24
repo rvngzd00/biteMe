@@ -11,7 +11,7 @@ export default defineConfig({
   server: {
     port: 5197,
     ...local,
-    fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/BITE_ME_Development_Pack/**', '**/reports/**'] },
+    fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**'] },
   },
   preview: local,
 })

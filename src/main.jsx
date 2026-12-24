@@ -28,8 +28,8 @@ function AppShell() {
   const motion = useBiteMotion()
   useLayoutEffect(() => {
     document.documentElement.lang = lang
-    document.title = 'BITE ME · ' + t.city + ' — ' + t.demoShort
-    document.querySelector('meta[name=description]').content = t.subtitle+' '+t.demo
+    document.title = 'BITE ME · ' + t.city
+    document.querySelector('meta[name=description]').content = t.subtitle
     document.querySelector('meta[property="og:title"]').content = document.title
   }, [lang, t])
   function change(code) {

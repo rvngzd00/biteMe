@@ -38,7 +38,7 @@ export function MenuSection({t, select}) {
     <div className="section-head">
       <h2 id="menu-title">{t.menuTitle}<Rays/></h2>
       <MenuFilter t={t} active={active} onChange={choose}/>
-      <p className="source">{priceNotice[t.lang]} {t.illustration}.</p>
+      <p className="source">{priceNotice[t.lang]}</p>
       <a className="button" href={orderUrl(t.lang)}>{t.order}<Arrow direction="out"/></a>
     </div>
     <div>

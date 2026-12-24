@@ -1,2 +1,0 @@
-# BITE ME Premium Experience Development Pack
-Read START_HERE.md. Research, original design blueprint, menu JSON/CSV, motion spec, implementation and QA plan, commercial scripts. All documentation in English except LV copy. This package is independent and unofficial, no rights-cleared brand photography. It is not a built React website. The supplied original graphic SVGs are usable development geometry, not official branding.

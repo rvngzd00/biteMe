@@ -1,0 +1,657 @@
+{
+  "business": {
+    "name": "BITE ME",
+    "address": "11. novembra krastmala 9, Rīga, LV-1050, Latvia",
+    "phone": "+37161112100",
+    "instagram": "https://www.instagram.com/biteme.riga/",
+    "deliveryHours": {
+      "mon": null,
+      "tue": "11:00–19:00",
+      "wed": "11:00–19:00",
+      "thu": "11:00–19:00",
+      "fri": "11:00–22:00",
+      "sat": "11:00–22:00",
+      "sun": "11:00–19:00"
+    },
+    "architectureStudio": "OAD",
+    "architectureYear": 2026,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11.%20novembra%20krastmala%209%2C%20Riga"
+  },
+  "channels": [
+    {
+      "id": "wolt",
+      "url": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "status": "verified_listing",
+      "label": {
+        "en": "Order on Wolt",
+        "lv": "Pasūtīt Wolt",
+        "ru": "Заказать в Wolt"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "beef-smash",
+      "name": {
+        "lv": "LIELLOPA SMASH",
+        "en": "Beef smash",
+        "ru": "Смэш с говядиной"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Liellopa kotlete",
+          "en": "Beef patty",
+          "ru": "Говяжья котлета"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "Pesto",
+          "en": "Pesto",
+          "ru": "Песто"
+        },
+        {
+          "lv": "Sīpolu marmelāde",
+          "en": "Onion marmalade",
+          "ru": "Луковый мармелад"
+        },
+        {
+          "lv": "Marinēti gurķi",
+          "en": "Pickled cucumbers",
+          "ru": "Маринованные огурцы"
+        },
+        {
+          "lv": "Saldskābā mērce",
+          "en": "Sweet-and-sour sauce",
+          "ru": "Кисло-сладкий соус"
+        },
+        {
+          "lv": "BITE ME mērce",
+          "en": "BITE ME sauce",
+          "ru": "Соус BITE ME"
+        }
+      ],
+      "priceEUR": 13,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "egg-ham",
+      "name": {
+        "lv": "OLA UN ŠĶIŅĶIS",
+        "en": "Egg & ham",
+        "ru": "Яйцо и ветчина"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Olu kultenis",
+          "en": "Scrambled eggs",
+          "ru": "Яичница-болтунья"
+        },
+        {
+          "lv": "Mortadella",
+          "en": "Mortadella",
+          "ru": "Мортаделла"
+        },
+        {
+          "lv": "Loki",
+          "en": "Spring onions",
+          "ru": "Зелёный лук"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "BITE ME mērce",
+          "en": "BITE ME sauce",
+          "ru": "Соус BITE ME"
+        }
+      ],
+      "priceEUR": 9,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "onion-marmalade",
+      "name": {
+        "lv": "ONION MARMELADE",
+        "en": "Onion marmalade",
+        "ru": "Луковый мармелад"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Tofu",
+          "en": "Tofu",
+          "ru": "Тофу"
+        },
+        {
+          "lv": "Sīpolu marmelāde",
+          "en": "Onion marmalade",
+          "ru": "Луковый мармелад"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "Rieksti",
+          "en": "Nuts",
+          "ru": "Орехи"
+        },
+        {
+          "lv": "BITE ME mērce",
+          "en": "BITE ME sauce",
+          "ru": "Соус BITE ME"
+        }
+      ],
+      "priceEUR": 10,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "pulled-pork",
+      "name": {
+        "lv": "CŪKGAĻAS",
+        "en": "Pulled pork",
+        "ru": "Томлёная свинина"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Plucināta cūkgaļa",
+          "en": "Pulled pork",
+          "ru": "Томлёная свинина"
+        },
+        {
+          "lv": "Štovēti kāposti",
+          "en": "Stewed cabbage",
+          "ru": "Тушёная капуста"
+        },
+        {
+          "lv": "Ogas",
+          "en": "Berries",
+          "ru": "Ягоды"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "Medus un sinepju mērce",
+          "en": "Honey-mustard sauce",
+          "ru": "Медово-горчичный соус"
+        }
+      ],
+      "priceEUR": 11,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "kimchi",
+      "name": {
+        "lv": "KIMCHI",
+        "en": "Kimchi",
+        "ru": "Кимчи"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Kimchi",
+          "en": "Kimchi",
+          "ru": "Кимчи"
+        },
+        {
+          "lv": "Čedaras siers",
+          "en": "Cheddar cheese",
+          "ru": "Сыр чеддер"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "Grauzdētas sēklas",
+          "en": "Toasted seeds",
+          "ru": "Обжаренные семечки"
+        },
+        {
+          "lv": "Loki",
+          "en": "Spring onions",
+          "ru": "Зелёный лук"
+        },
+        {
+          "lv": "BITE ME mērce",
+          "en": "BITE ME sauce",
+          "ru": "Соус BITE ME"
+        }
+      ],
+      "priceEUR": 9,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "cheese",
+      "name": {
+        "lv": "SIERMAIZĪTE",
+        "en": "Grilled cheese",
+        "ru": "Сэндвич с сыром"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Čedaras siers",
+          "en": "Cheddar cheese",
+          "ru": "Сыр чеддер"
+        },
+        {
+          "lv": "Edam siers",
+          "en": "Edam cheese",
+          "ru": "Сыр эдам"
+        },
+        {
+          "lv": "BITE ME mērce",
+          "en": "BITE ME sauce",
+          "ru": "Соус BITE ME"
+        },
+        {
+          "lv": "Tomātu mērce",
+          "en": "Tomato sauce",
+          "ru": "Томатный соус"
+        }
+      ],
+      "priceEUR": 7,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "slow-chicken",
+      "name": {
+        "lv": "LĒNĀ VISTA",
+        "en": "Slow-cooked chicken",
+        "ru": "Томлёная курица"
+      },
+      "categoryId": "sandwiches",
+      "ingredients": [
+        {
+          "lv": "Lēni gatavota vistas fileja",
+          "en": "Slow-cooked chicken fillet",
+          "ru": "Томлёное куриное филе"
+        },
+        {
+          "lv": "Paprikas biezenis ar coleslaw",
+          "en": "Pepper purée with coleslaw",
+          "ru": "Пюре из сладкого перца с коул слоу"
+        },
+        {
+          "lv": "Brinzas siers",
+          "en": "Bryndza cheese",
+          "ru": "Брынза"
+        }
+      ],
+      "priceEUR": 11,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "lunch-combo",
+      "name": {
+        "lv": "LUNCH COMBO",
+        "en": "Lunch combo",
+        "ru": "Обеденный набор"
+      },
+      "categoryId": "meals",
+      "ingredients": [
+        {
+          "lv": "Sezonas ķirbju krēmzupa",
+          "en": "Seasonal pumpkin cream soup",
+          "ru": "Сезонный тыквенный крем-суп"
+        },
+        {
+          "lv": "Dedzināta kukurūza",
+          "en": "Charred corn",
+          "ru": "Кукуруза на гриле"
+        },
+        {
+          "lv": "Zaļumu eļļa",
+          "en": "Herb oil",
+          "ru": "Масло с зеленью"
+        },
+        {
+          "lv": "Ķirbju sēklas",
+          "en": "Pumpkin seeds",
+          "ru": "Тыквенные семечки"
+        },
+        {
+          "lv": "Mazā siera grilmaize",
+          "en": "Small grilled cheese sandwich",
+          "ru": "Мини-сэндвич с сыром"
+        }
+      ],
+      "priceEUR": 11,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "french-toast",
+      "name": {
+        "lv": "FRENCH TOAST",
+        "en": "French toast",
+        "ru": "Французский тост"
+      },
+      "categoryId": "meals",
+      "ingredients": [
+        {
+          "lv": "Pašu cepta maize",
+          "en": "House-made bread",
+          "ru": "Хлеб собственной выпечки"
+        },
+        {
+          "lv": "Sabajons",
+          "en": "Sabayon",
+          "ru": "Сабайон"
+        },
+        {
+          "lv": "Grieķu jogurts",
+          "en": "Greek yogurt",
+          "ru": "Греческий йогурт"
+        },
+        {
+          "lv": "Sezonas ogas",
+          "en": "Seasonal berries",
+          "ru": "Сезонные ягоды"
+        },
+        {
+          "lv": "Ābolu karamele",
+          "en": "Apple caramel",
+          "ru": "Яблочная карамель"
+        },
+        {
+          "lv": "Kraukšķīgs cepums",
+          "en": "Crisp cookie",
+          "ru": "Хрустящее печенье"
+        }
+      ],
+      "priceEUR": 8,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "fries",
+      "name": {
+        "lv": "French Fries",
+        "en": "French fries",
+        "ru": "Картофель фри"
+      },
+      "categoryId": "sides",
+      "ingredients": [],
+      "priceEUR": 5,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "mayo",
+      "name": {
+        "lv": "Bite Me Mayo!",
+        "en": "Bite Me Mayo!",
+        "ru": "Bite Me Mayo!"
+      },
+      "categoryId": "sides",
+      "ingredients": [
+        {
+          "lv": "Sojas piens",
+          "en": "Soy milk",
+          "ru": "Соевое молоко"
+        },
+        {
+          "lv": "Sinepes",
+          "en": "Mustard",
+          "ru": "Горчица"
+        },
+        {
+          "lv": "Ķiploku confit",
+          "en": "Garlic confit",
+          "ru": "Чеснок конфи"
+        }
+      ],
+      "priceEUR": 1.5,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "ketchup",
+      "name": {
+        "lv": "Ketchup",
+        "en": "Ketchup",
+        "ru": "Кетчуп"
+      },
+      "categoryId": "sides",
+      "ingredients": [],
+      "priceEUR": 1.5,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "water",
+      "name": {
+        "lv": "Duna overpriced water",
+        "en": "Duna overpriced water",
+        "ru": "Вода Duna overpriced water"
+      },
+      "categoryId": "drinks",
+      "ingredients": [],
+      "priceEUR": 2.5,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "apple-juice",
+      "name": {
+        "lv": "Aupe dzirkstošā bio ābolu sula",
+        "en": "Aupe sparkling organic apple juice",
+        "ru": "Газированный органический яблочный сок Aupe"
+      },
+      "categoryId": "drinks",
+      "ingredients": [],
+      "priceEUR": 4,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "tea-raspberry",
+      "name": {
+        "lv": "Plūkt x Duna dzirkstošā tēja BloomingRasbery",
+        "en": "Plūkt × Duna sparkling tea BloomingRasbery",
+        "ru": "Игристый чай Plūkt × Duna BloomingRasbery"
+      },
+      "categoryId": "drinks",
+      "ingredients": [],
+      "priceEUR": 4,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    },
+    {
+      "id": "tea-blossom",
+      "name": {
+        "lv": "Plūkt x Duna dzirkstošā tēja Blossom",
+        "en": "Plūkt × Duna sparkling tea Blossom",
+        "ru": "Игристый чай Plūkt × Duna Blossom"
+      },
+      "categoryId": "drinks",
+      "ingredients": [],
+      "priceEUR": 4,
+      "priceType": "wolt_delivery_snapshot",
+      "orderUrl": "https://wolt.com/en/lva/riga/restaurant/bite-me-artilerijas",
+      "sourceId": "S01",
+      "verifiedAt": "2026-12-15",
+      "assetId": null
+    }
+  ],
+  "menu": {
+    "currency": "EUR",
+    "priceNotice": {
+      "en": "Wolt delivery prices, checked 15 Dec 2026. In-store prices may differ.",
+      "lv": "Wolt piegādes cenas, pārbaudītas 15.12.2026. Cenas uz vietas var atšķirties.",
+      "ru": "Цены на доставку Wolt от 15.12.2026. Цены в ресторане могут отличаться."
+    },
+    "productIds": [
+      "beef-smash",
+      "egg-ham",
+      "onion-marmalade",
+      "pulled-pork",
+      "kimchi",
+      "cheese",
+      "slow-chicken",
+      "lunch-combo",
+      "french-toast",
+      "fries",
+      "mayo",
+      "ketchup",
+      "water",
+      "apple-juice",
+      "tea-raspberry",
+      "tea-blossom"
+    ],
+    "snapshotDate": "2026-12-15",
+    "sourceId": "S01",
+    "excluded": [
+      "cutlery: spoon and knife (EUR 0.10 each), not food"
+    ],
+    "availabilityNotice": "Not a live inventory."
+  },
+  "categories": [
+    {
+      "id": "sandwiches",
+      "name": {
+        "en": "Grilled sandwiches",
+        "lv": "Grilmaizes",
+        "ru": "Сэндвичи на гриле"
+      }
+    },
+    {
+      "id": "meals",
+      "name": {
+        "en": "Meals & sweet",
+        "lv": "Ēdieni un saldie",
+        "ru": "Блюда и десерты"
+      }
+    },
+    {
+      "id": "sides",
+      "name": {
+        "en": "Sides & sauces",
+        "lv": "Piedevas un mērces",
+        "ru": "Гарниры и соусы"
+      }
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "en": "Drinks",
+        "lv": "Dzērieni",
+        "ru": "Напитки"
+      }
+    }
+  ],
+  "labels": {
+    "lv": {
+      "navMenu": "Ēdienkarte",
+      "navSpace": "Telpa",
+      "navVisit": "Apmeklē mūs",
+      "order": "Pasūtīt Wolt",
+      "hero": "IEKODIES!",
+      "subtitle": "Grilmaizes Rīgā.",
+      "inside": "Ieskaties, kas iekšā",
+      "whole": "Vesela grilmaize",
+      "ingredients": "Norādītās sastāvdaļas",
+      "unknownAllergens": "Par alergēniem jautā restorānā.",
+      "hours": "Wolt piegādes laiki",
+      "hoursUnknown": "Darba laiku precizē restorānā.",
+      "source": "Piegādes cenas · 15.12.2026.",
+      "visit": "Atrodi mūs",
+      "filterAll": "Visi",
+      "close": "Aizvērt",
+      "next": "Nākamā grilmaize",
+      "previous": "Iepriekšējā grilmaize",
+      "noMatches": "Nav atbilstošu ēdienu.",
+      "photoPending": "Produkta foto gaida apstiprinājumu"
+    },
+    "en": {
+      "navMenu": "Menu",
+      "navSpace": "The space",
+      "navVisit": "Visit",
+      "order": "Order on Wolt",
+      "hero": "TAKE A BITE.",
+      "subtitle": "Grilled sandwiches in Riga.",
+      "inside": "See what’s inside",
+      "whole": "Whole sandwich",
+      "ingredients": "Listed ingredients",
+      "unknownAllergens": "Ask the restaurant about allergens.",
+      "hours": "Wolt delivery hours",
+      "hoursUnknown": "Venue hours: please confirm with the restaurant.",
+      "source": "Delivery prices · 15 Dec 2026",
+      "visit": "Find us",
+      "filterAll": "All",
+      "close": "Close",
+      "next": "Next sandwich",
+      "previous": "Previous sandwich",
+      "noMatches": "No matching items.",
+      "photoPending": "Product photography pending approval"
+    }
+  }
+}

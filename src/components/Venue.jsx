@@ -14,10 +14,9 @@ function Perspective({id,t,index}) {
       <button className="view" aria-label={zoom?t.zoomOut:t.zoomIn} aria-pressed={zoom} onClick={()=>setZoom(!zoom)}>
         <img src={'/images/'+id+'-1536.webp'} loading="lazy" onError={()=>setFailed(true)}
           srcSet={'/images/'+id+'-768.webp 768w, /images/'+id+'-1536.webp 1536w'}
-          sizes="(max-width: 760px) 100vw, 65vw" alt={t.views[index]+' · '+t.render}/>
+          sizes="(max-width: 760px) 100vw, 65vw" alt={t.views[index]}/>
         <span aria-hidden="true">{zoom?'−':'+'}</span>
       </button>}
-    <figcaption>{t.render}</figcaption>
   </figure>
 }
 
@@ -74,6 +73,6 @@ export function Footer({t,change}) {
       <a href="#home">{t.top}<Arrow direction="up"/></a>
     </div>
     <Poster/>
-    <div className="fine"><strong>{t.demo}</strong><p>{t.concept} · Ravan Aghazada</p></div>
+    <div className="fine"><strong className="site-signature">CRAFTED BY RVNGZD®</strong></div>
   </div></footer>
 }

@@ -1,2 +1,0 @@
-PASS: JSON, SVG, 16 product IDs and categories, CSV parity, manifest file bytes, required paths, localization keys. No website or browser tests executed.
-Rendered desktop/mobile/storyboard SVGs to PNG; desktop and mobile layouts visually inspected. These are annotated blueprints, not real food mockups or browser screenshots.
