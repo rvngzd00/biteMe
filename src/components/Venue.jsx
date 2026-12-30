@@ -73,6 +73,6 @@ export function Footer({t,change}) {
       <a href="#home">{t.top}<Arrow direction="up"/></a>
     </div>
     <Poster/>
-    <div className="fine"><strong className="site-signature">CRAFTED BY RVNGZD®</strong></div>
+    <div className="fine"><strong className="site-signature"><a className="creator-link" href="https://rvngzd.com/" target="_blank" rel="noopener noreferrer">CRAFTED BY RVNGZD ©</a></strong></div>
   </div></footer>
 }
